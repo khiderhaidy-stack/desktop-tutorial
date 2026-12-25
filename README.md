@@ -1,5 +1,14 @@
-# Welcome to GitHub Desktop!
+# Sea Table
 
-This is your README. READMEs are where you can communicate what your project is and how to use it.
+A multi-page restaurant website (front-end only).
 
-Write your name on line 6, save it, and then head back to GitHub Desktop.
+## Pages
+Home, Menu (search and filter), About, Reservation (form validation), Location (accordion).
+
+## Technologies
+HTML, CSS, JavaScript, Git, GitHub Pages.
+
+## How to run
+Open index.html in a browser.
+
+The restaurant, address and prices are fictional. Images are generated illustrations.

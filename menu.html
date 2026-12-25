@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Menu | Sea Table</title>
+  <meta name="description" content="Browse and filter the Sea Table menu and prices.">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Nunito+Sans:wght@400;700&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/fish.webp">
+</head>
+<body>
+  <header>
+    <a class="logo" href="index.html">Sea Table</a>
+    <button id="menu-btn" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="menu.html" aria-current="page">Menu</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="reservation.html">Reservation</a></li>
+        <li><a href="location.html">Location</a></li>
+      </ul>
+    </nav>
+    <button id="theme-btn">Dark mode</button>
+  </header>
+  <main>
+    <h1>Our menu</h1>
+    <label for="search">Search for a dish</label>
+    <input type="search" id="search">
+    <div class="filters">
+      <button class="filter" data-filter="all" aria-pressed="true">All</button>
+      <button class="filter" data-filter="main" aria-pressed="false">Main</button>
+      <button class="filter" data-filter="seafood" aria-pressed="false">Seafood</button>
+      <button class="filter" data-filter="dessert" aria-pressed="false">Dessert</button>
+      <button class="filter" data-filter="drink" aria-pressed="false">Drink</button>
+    </div>
+    <p id="no-results" hidden>No dishes match. Try another word or choose All.</p>
+    <div class="grid">
+      <article class="dish" data-type="main">
+        <img src="images/koshari.webp" alt="photo of Koshari" width="600" height="420">
+        <h2>Koshari</h2>
+        <p>Rice, lentils and pasta with tomato sauce and fried onions.</p>
+        <strong>60 EGP</strong>
+      </article>
+      <article class="dish" data-type="seafood">
+        <img src="images/fish.webp" alt="photo of Grilled Sea Bass" width="600" height="420">
+        <h2>Grilled Sea Bass</h2>
+        <p>Fresh fish with lemon, garlic and cumin.</p>
+        <strong>220 EGP</strong>
+      </article>
+      <article class="dish" data-type="seafood">
+        <img src="images/shrimp.webp" alt="photo of Shrimp Rice" width="600" height="420">
+        <h2>Shrimp Rice</h2>
+        <p>Brown seafood rice topped with shrimp.</p>
+        <strong>190 EGP</strong>
+      </article>
+      <article class="dish" data-type="main">
+        <img src="images/molokhia.webp" alt="photo of Molokhia and Chicken" width="600" height="420">
+        <h2>Molokhia and Chicken</h2>
+        <p>Green soup served with roast chicken and rice.</p>
+        <strong>150 EGP</strong>
+      </article>
+      <article class="dish" data-type="dessert">
+        <img src="images/umali.webp" alt="photo of Om Ali" width="600" height="420">
+        <h2>Om Ali</h2>
+        <p>Warm pastry pudding with milk and nuts.</p>
+        <strong>70 EGP</strong>
+      </article>
+      <article class="dish" data-type="drink">
+        <img src="images/juice.webp" alt="photo of Lemon Mint Juice" width="600" height="420">
+        <h2>Lemon Mint Juice</h2> 
+        <p>Cold fresh lemon blended with mint.</p>
+        <strong>40 EGP</strong>
+      </article>
+    </div>
+  </main>
+  <footer>
+    <p>Sea Table, Alexandria. Open daily from 12 pm to 11 pm.</p>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
